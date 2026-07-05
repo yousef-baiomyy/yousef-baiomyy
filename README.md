@@ -94,6 +94,7 @@ Solo-built, single-codebase (~16,000 lines), backed by Supabase (Postgres, RLS, 
 - Google Apps Script as backend middleware connecting the storefront to Sheets/Telegram
 
 **Stack:** React · TypeScript · Vite · Google Apps Script · Telegram Bot API
+**Live:** [glow-care-updated.vercel.app](https://glow-care-updated.vercel.app)
 
 ---
 
@@ -115,18 +116,6 @@ Solo-built, single-codebase (~16,000 lines), backed by Supabase (Postgres, RLS, 
 - Practiced handling common real-world pandas pitfalls and edge cases
 
 **Stack:** Python · Pandas
-
----
-
-## 📈 GitHub Stats
-
-<div align="center">
-
-<!-- Confirm this matches your exact GitHub username before publishing -->
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Yousef-Baiomyy&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Yousef-Baiomyy&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
 
 ---
 
